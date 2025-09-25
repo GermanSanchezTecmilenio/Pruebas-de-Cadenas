@@ -1,0 +1,24 @@
+/*Reglas para aplicarlo a todos los H1 de la pagina
+tipoComponente{
+atributos que vas a aplicar
+}
+*/
+h1{
+    color:aqua;
+}
+
+h2{
+    color:brown;
+}
+
+/*Colores a los label y al button*/
+
+label{
+    color: chocolate;
+}ini
+button{
+    color: darkslateblue;
+}
+body{
+    background-color: forestgreen;
+}
